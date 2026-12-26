@@ -5,7 +5,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { Mail, ArrowRight, Send, CheckCircle, AlertCircle, Loader2, Clock, User, Building, Grid, MessageSquare, Users, Monitor, TrendingUp, Headset, Shield, Phone, MapPin } from "lucide-react";
+import { Mail, ArrowRight, Send, CheckCircle, AlertCircle, Loader2, Clock, User, Building, Grid, MessageSquare, Users, Monitor, TrendingUp, Headset, Shield, MapPin } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
 // ─── Netlify Forms helper ─────────────────────────────────────────────────────
@@ -389,10 +389,10 @@ const ContactSection = () => {
               <p className="text-muted-foreground text-sm">We're here to help you on your AI transformation journey.</p>
             </div>
 
-            {/* Four contact cards */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 bg-white">
+            {/* Three contact cards */}
+            <div className="grid grid-cols-1 md:grid-cols-3 bg-white">
               {/* Email */}
-              <div className="flex flex-col items-center text-center px-6 py-8 border-b sm:border-b-0 sm:border-r border-gray-100">
+              <div className="flex flex-col items-center text-center px-6 py-8 border-b md:border-b-0 md:border-r border-gray-100">
                 <div className="w-11 h-11 bg-red-50 rounded-full flex items-center justify-center mb-3 text-[#a01526]">
                   <Mail className="h-5 w-5" />
                 </div>
@@ -403,18 +403,8 @@ const ContactSection = () => {
                 <p className="text-[11px] text-muted-foreground leading-relaxed">We'll reply to you as soon as possible.</p>
               </div>
 
-              {/* Call */}
-              <div className="flex flex-col items-center text-center px-6 py-8 border-b sm:border-b-0 lg:border-r border-gray-100">
-                <div className="w-11 h-11 bg-red-50 rounded-full flex items-center justify-center mb-3 text-[#a01526]">
-                  <Phone className="h-5 w-5" />
-                </div>
-                <h4 className="font-semibold text-foreground mb-1 text-sm">Call Us</h4>
-                <p className="text-[#a01526] font-semibold text-sm mb-1.5">+91-9900245353</p>
-                <p className="text-[11px] text-muted-foreground">Mon - Sat | 9:30 AM - 6:30 PM</p>
-              </div>
-
               {/* US Office */}
-              <div className="flex flex-col items-center text-center px-6 py-8 border-b sm:border-r sm:border-b-0 border-gray-100">
+              <div className="flex flex-col items-center text-center px-6 py-8 border-b md:border-r md:border-b-0 border-gray-100">
                 <div className="w-11 h-11 bg-red-50 rounded-full flex items-center justify-center mb-3 text-[#a01526]">
                   <MapPin className="h-5 w-5" />
                 </div>
